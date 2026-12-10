@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="x-apple-disable-message-reformatting" content="yes" />
+    <meta name="color-scheme" content="light" />
+    <meta name="supported-color-schemes" content="light" />
+    <title>Welcome to Trending Picks!</title>
+    <style type="text/css">
+      body,
+      table,
+      td,
+      a {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+      table,
+      td {
+        mso-table-lspace: 0pt;
+        mso-table-rspace: 0pt;
+      }
+      body {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        background-color: #F3F4F6 !important;
+      }
+      a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+      }
+      @media only screen and (max-width: 600px) {
+        .email-outer {
+          padding: 24px 12px !important;
+        }
+        .email-card {
+          padding: 36px 22px !important;
+          border-radius: 14px !important;
+        }
+        .email-heading {
+          font-size: 26px !important;
+          line-height: 1.2 !important;
+        }
+        .email-greeting {
+          font-size: 17px !important;
+        }
+        .email-cta {
+          padding: 13px 26px !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    style="margin:0;padding:0;background-color:#F3F4F6;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;"
+  >
+    <!-- Preheader text for Gmail Android, iPhone & Desktop inbox preview -->
+    <div
+      style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;font-size:1px;line-height:1px;color:#F3F4F6;"
+    >
+      Confirm your email address to get started on Trending Picks — Discover. Explore. Shop.
+    </div>
+
+    <table
+      role="presentation"
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      width="100%"
+      style="width:100%;background-color:#F3F4F6;margin:0;padding:0;"
+    >
+      <tr>
+        <td
+          align="center"
+          valign="top"
+          class="email-outer"
+          style="padding:40px 16px;background-color:#F3F4F6;"
+        >
+          <!--[if mso]>
+          <table role="presentation" align="center" border="0" cellpadding="0" cellspacing="0" width="560">
+            <tr>
+              <td align="center" valign="top">
+          <![endif]-->
+          <table
+            role="presentation"
+            align="center"
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            style="width:100%;max-width:560px;margin:0 auto;background-color:#FFFFFF;border:1px solid #E5E7EB;border-radius:16px;box-shadow:0 1px 3px rgba(23,26,44,0.06);"
+          >
+            <tr>
+              <td
+                align="center"
+                class="email-card"
+                style="padding:48px 36px;text-align:center;background-color:#FFFFFF;border-radius:16px;"
+              >
+                <!-- Trending Picks BrandMark Logo (table/inline-CSS for universal Gmail & mobile rendering) -->
+                <table
+                  role="presentation"
+                  align="center"
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  style="margin:0 auto 24px auto;"
+                >
+                  <tr>
+                    <td
+                      width="56"
+                      height="56"
+                      align="center"
+                      valign="middle"
+                      bgcolor="#171A2C"
+                      style="width:56px;height:56px;background-color:#171A2C;border-radius:50%;text-align:center;vertical-align:middle;"
+                    >
+                      <span
+                        style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:28px;font-weight:800;line-height:56px;color:#FFFFFF;letter-spacing:-0.02em;display:inline-block;"
+                      >T</span><span
+                        style="display:inline-block;width:7px;height:7px;border-radius:50%;background-color:#F4A62A;margin-left:1px;vertical-align:baseline;font-size:0;line-height:0;"
+                      >&nbsp;</span>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Personalized Greeting -->
+                {{ if .Data.full_name }}
+                <p
+                  class="email-greeting"
+                  style="margin:0 0 12px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:18px;line-height:1.4;font-weight:400;color:#4B5563;"
+                >
+                  Hello,
+                  <strong style="font-weight:800;color:#171A2C;">{{ .Data.full_name }}</strong>
+                </p>
+                {{ else if .Data.name }}
+                <p
+                  class="email-greeting"
+                  style="margin:0 0 12px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:18px;line-height:1.4;font-weight:400;color:#4B5563;"
+                >
+                  Hello,
+                  <strong style="font-weight:800;color:#171A2C;">{{ .Data.name }}</strong>
+                </p>
+                {{ else }}
+                <p
+                  class="email-greeting"
+                  style="margin:0 0 12px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:18px;line-height:1.4;font-weight:500;color:#4B5563;"
+                >
+                  Hello!
+                </p>
+                {{ end }}
+
+                <!-- Main Heading -->
+                <h1
+                  class="email-heading"
+                  style="margin:0 0 14px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:34px;line-height:1.15;font-weight:800;letter-spacing:-0.025em;color:#171A2C;"
+                >
+                  Welcome to <span style="color:#F4A62A;white-space:nowrap;">Trending Picks</span>!
+                </h1>
+
+                <!-- Tagline -->
+                <p
+                  style="margin:0 0 28px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;font-weight:500;letter-spacing:0.015em;color:#4B5563;"
+                >
+                  Discover. Explore. Shop.
+                </p>
+
+                <!-- Verified Supabase Confirmation CTA Button -->
+                <table
+                  role="presentation"
+                  align="center"
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  style="margin:0 auto 28px auto;"
+                >
+                  <tr>
+                    <td
+                      align="center"
+                      bgcolor="#F4A62A"
+                      style="background-color:#F4A62A;border-radius:8px;text-align:center;"
+                    >
+                      <!--[if mso]>
+                      <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{ .ConfirmationURL }}" style="height:44px;v-text-anchor:middle;width:190px;" arcsize="18%" stroke="f" fillcolor="#F4A62A">
+                        <w:anchorlock/>
+                        <center style="color:#171A2C;font-family:sans-serif;font-size:14px;font-weight:bold;">
+                          SHOP NOW &rarr;
+                        </center>
+                      </v:roundrect>
+                      <![endif]-->
+                      <!--[if !mso]><!-- -->
+                      <a
+                        href="{{ .ConfirmationURL }}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="email-cta"
+                        style="display:inline-block;padding:13px 30px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.25;font-weight:800;letter-spacing:0.03em;color:#171A2C !important;text-decoration:none !important;background-color:#F4A62A;border-radius:8px;"
+                      >
+                        <span style="color:#171A2C;text-decoration:none;">SHOP NOW &rarr;</span>
+                      </a>
+                      <!--<![endif]-->
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Supporting Copy -->
+                <p
+                  style="margin:0 auto;max-width:420px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.65;font-weight:400;color:#4B5563;"
+                >
+                  We&#39;re happy to have you with us. Discover exciting products, explore collections, and find your next favorite picks.
+                </p>
+              </td>
+            </tr>
+          </table>
+          <!--[if mso]>
+              </td>
+            </tr>
+          </table>
+          <![endif]-->
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

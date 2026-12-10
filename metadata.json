@@ -1,0 +1,6 @@
+{
+  "name": "Trending Picks",
+  "description": "Trending Picks — Discover. Explore. Shop. A product discovery platform featuring curated collections and shopping links to partner retailers such as Meesho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
